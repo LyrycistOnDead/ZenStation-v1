@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+build/
+dist/
+*.spec
+
+zenstation.db
+prebuilt_downloads/
+
+.idea/
+.vscode/
